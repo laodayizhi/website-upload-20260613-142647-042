@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>分类片库-国产好剧</title>
+  <meta name="description" content="国产电视剧视频免费在线播放分类总览，提供热播好剧、高清电影、悬疑惊悚、爱情剧情、动作冒险、奇幻科幻等多维片库入口。">
+  <meta name="keywords" content="国产电视剧视频免费在线播放—高清全集资源推荐-国产好剧,国产,视频,免费,在线观看,高清,影视大全">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="min-h-screen flex flex-col bg-paper-200">
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-mist-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16 md:h-20">
+        <a href="./index.html" class="flex items-center space-x-3 group" aria-label="国产好剧">
+          <span class="w-10 h-10 bg-gradient-to-br from-mountain-500 to-mountain-700 rounded-lg flex items-center justify-center transform group-hover:scale-105 transition-transform logo-mark">剧</span>
+          <span class="flex flex-col">
+            <span class="text-xl font-bold text-ink-900 tracking-wide">国产好剧</span>
+            <span class="text-xs text-mist-600 hidden sm:block">高清全集在线观看</span>
+          </span>
+        </a>
+        <nav class="hidden lg:flex items-center space-x-8" aria-label="主导航">
+          <a href="./index.html" class="text-ink-700 hover:text-mountain-600 font-medium transition-colors">首页</a>
+          <div class="relative group">
+            <a href="./categories.html" class="text-ink-700 hover:text-mountain-600 font-medium transition-colors">分类浏览</a>
+            <div class="nav-dropdown absolute left-0 mt-2 bg-white rounded-lg shadow-xl border border-mist-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform group-hover:translate-y-0 translate-y-2">
+              <div class="py-2">
+              <a href="./category-hot-drama.html" class="block px-4 py-2 text-sm text-ink-700 hover:bg-mountain-50 hover:text-mountain-700 transition-colors">热播好剧</a>
+              <a href="./category-hd-movie.html" class="block px-4 py-2 text-sm text-ink-700 hover:bg-mountain-50 hover:text-mountain-700 transition-colors">高清电影</a>
+              <a href="./category-mystery-thriller.html" class="block px-4 py-2 text-sm text-ink-700 hover:bg-mountain-50 hover:text-mountain-700 transition-colors">悬疑惊悚</a>
+              <a href="./category-romance-drama.html" class="block px-4 py-2 text-sm text-ink-700 hover:bg-mountain-50 hover:text-mountain-700 transition-colors">爱情剧情</a>
+              <a href="./category-action-adventure.html" class="block px-4 py-2 text-sm text-ink-700 hover:bg-mountain-50 hover:text-mountain-700 transition-colors">动作冒险</a>
+              <a href="./category-fantasy-sci-fi.html" class="block px-4 py-2 text-sm text-ink-700 hover:bg-mountain-50 hover:text-mountain-700 transition-colors">奇幻科幻</a>
+              <a href="./category-comedy-family.html" class="block px-4 py-2 text-sm text-ink-700 hover:bg-mountain-50 hover:text-mountain-700 transition-colors">喜剧家庭</a>
+              <a href="./category-history-biography.html" class="block px-4 py-2 text-sm text-ink-700 hover:bg-mountain-50 hover:text-mountain-700 transition-colors">历史传记</a>
+              <a href="./category-animation-kids.html" class="block px-4 py-2 text-sm text-ink-700 hover:bg-mountain-50 hover:text-mountain-700 transition-colors">动漫少儿</a>
+              <a href="./category-world-picks.html" class="block px-4 py-2 text-sm text-ink-700 hover:bg-mountain-50 hover:text-mountain-700 transition-colors">海外精选</a>
+              </div>
+            </div>
+          </div>
+          <a href="./ranking.html" class="text-ink-700 hover:text-mountain-600 font-medium transition-colors">热播榜</a>
+          <a href="./search.html" class="text-ink-700 hover:text-mountain-600 font-medium transition-colors">片库检索</a>
+        </nav>
+        <div class="flex items-center space-x-4">
+          <form action="./search.html" method="get" class="hidden md:block site-search-form">
+            <label class="relative block">
+              <span class="sr-only">搜索影片</span>
+              <input name="q" type="search" placeholder="搜索影片..." class="w-64 pl-4 pr-4 py-2 border border-mist-300 rounded-full bg-mist-50 focus:outline-none focus:ring-2 focus:ring-mountain-400 focus:border-transparent transition-all">
+            </label>
+          </form>
+          <button type="button" class="lg:hidden p-2 rounded-lg hover:bg-mist-100 transition-colors" data-menu-toggle aria-label="菜单">☰</button>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-nav lg:hidden border-t border-mist-200 bg-white" data-mobile-nav>
+      <div class="max-w-7xl mx-auto px-4 py-4 space-y-4">
+        <form action="./search.html" method="get" class="md:hidden site-search-form">
+          <input name="q" type="search" placeholder="搜索影片..." class="w-full pl-4 pr-4 py-2 border border-mist-300 rounded-full bg-mist-50 focus:outline-none focus:ring-2 focus:ring-mountain-400">
+        </form>
+        <a href="./index.html" class="block py-2 text-ink-700 hover:text-mountain-600 font-medium">首页</a>
+        <a href="./categories.html" class="block py-2 text-ink-700 hover:text-mountain-600 font-medium">分类总览</a>
+        <a href="./ranking.html" class="block py-2 text-ink-700 hover:text-mountain-600 font-medium">热播榜</a>
+        <div class="space-y-2">
+          <div class="text-sm font-semibold text-mist-600 uppercase tracking-wider px-2">分类浏览</div>
+          <a href="./category-hot-drama.html" class="block py-2 pl-4 text-ink-700 hover:text-mountain-600">热播好剧</a>
+          <a href="./category-hd-movie.html" class="block py-2 pl-4 text-ink-700 hover:text-mountain-600">高清电影</a>
+          <a href="./category-mystery-thriller.html" class="block py-2 pl-4 text-ink-700 hover:text-mountain-600">悬疑惊悚</a>
+          <a href="./category-romance-drama.html" class="block py-2 pl-4 text-ink-700 hover:text-mountain-600">爱情剧情</a>
+          <a href="./category-action-adventure.html" class="block py-2 pl-4 text-ink-700 hover:text-mountain-600">动作冒险</a>
+          <a href="./category-fantasy-sci-fi.html" class="block py-2 pl-4 text-ink-700 hover:text-mountain-600">奇幻科幻</a>
+          <a href="./category-comedy-family.html" class="block py-2 pl-4 text-ink-700 hover:text-mountain-600">喜剧家庭</a>
+          <a href="./category-history-biography.html" class="block py-2 pl-4 text-ink-700 hover:text-mountain-600">历史传记</a>
+          <a href="./category-animation-kids.html" class="block py-2 pl-4 text-ink-700 hover:text-mountain-600">动漫少儿</a>
+          <a href="./category-world-picks.html" class="block py-2 pl-4 text-ink-700 hover:text-mountain-600">海外精选</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="flex-1">
+    <section class="py-14 bg-white border-b border-mist-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <span class="section-kicker mb-4">分类片库</span>
+        <h1 class="text-4xl md:text-5xl font-bold text-ink-900 mb-5">国产好剧分类总览</h1>
+        <p class="text-lg text-mist-600 max-w-3xl leading-relaxed">围绕国产电视剧、电影、动漫与多元题材整理分类入口，快速进入热播内容、高清电影、悬疑惊悚、爱情剧情、动作冒险等片库页面。</p>
+      </div>
+    </section>
+    <section class="py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="category-panel rounded-2xl p-6">
+          <a href="./category-hot-drama.html" class="block">
+            <span class="section-kicker mb-4">热播好剧</span>
+            <h2 class="text-2xl font-bold text-ink-900 mb-3">热播好剧免费在线观看</h2>
+            <p class="text-mist-600 leading-relaxed mb-5">精选近期关注度较高的剧集与影片，适合快速进入高热度内容。</p>
+          </a>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-2 mb-5">
+            <a href="./movie-0035.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">胡涂司机</a><a href="./movie-0036.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">神鬼克星</a><a href="./movie-0066.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">行尸走肉第十一季</a><a href="./movie-0074.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">尘土恶魔</a><a href="./movie-0086.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">我在伊朗长大</a><a href="./movie-0102.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">公民凯恩</a>
+          </div>
+          <a href="./category-hot-drama.html" class="inline-flex items-center text-mountain-600 hover:text-mountain-700 font-semibold">进入分类 →</a>
+        </article>
+        <article class="category-panel rounded-2xl p-6">
+          <a href="./category-hd-movie.html" class="block">
+            <span class="section-kicker mb-4">高清电影</span>
+            <h2 class="text-2xl font-bold text-ink-900 mb-3">高清电影免费在线观看</h2>
+            <p class="text-mist-600 leading-relaxed mb-5">聚合画质清晰、题材多样的电影内容，覆盖剧情、动作、爱情与悬疑。</p>
+          </a>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-2 mb-5">
+            <a href="./movie-0014.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">谎话连篇</a><a href="./movie-0023.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">日本以外全部沉没</a><a href="./movie-0042.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">我的家乡好美第二季</a><a href="./movie-0049.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">淑女宠爱</a><a href="./movie-0052.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">大移民</a><a href="./movie-0054.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">跳吧,女孩</a>
+          </div>
+          <a href="./category-hd-movie.html" class="inline-flex items-center text-mountain-600 hover:text-mountain-700 font-semibold">进入分类 →</a>
+        </article>
+        <article class="category-panel rounded-2xl p-6">
+          <a href="./category-mystery-thriller.html" class="block">
+            <span class="section-kicker mb-4">悬疑惊悚</span>
+            <h2 class="text-2xl font-bold text-ink-900 mb-3">悬疑惊悚免费在线观看</h2>
+            <p class="text-mist-600 leading-relaxed mb-5">收录悬念强、节奏紧张、反转丰富的惊悚与悬疑作品。</p>
+          </a>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-2 mb-5">
+            <a href="./movie-0009.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">一周的朋友2017</a><a href="./movie-0012.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">加油印度!</a><a href="./movie-0016.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">谜域之噬魂岭</a><a href="./movie-0017.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">一个女大学生的告白</a><a href="./movie-0033.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">幸运的丹尼尔</a><a href="./movie-0034.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">仙武传</a>
+          </div>
+          <a href="./category-mystery-thriller.html" class="inline-flex items-center text-mountain-600 hover:text-mountain-700 font-semibold">进入分类 →</a>
+        </article>
+        <article class="category-panel rounded-2xl p-6">
+          <a href="./category-romance-drama.html" class="block">
+            <span class="section-kicker mb-4">爱情剧情</span>
+            <h2 class="text-2xl font-bold text-ink-900 mb-3">爱情剧情免费在线观看</h2>
+            <p class="text-mist-600 leading-relaxed mb-5">整理情感浓度高、叙事细腻的爱情与现实剧情内容。</p>
+          </a>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-2 mb-5">
+            <a href="./movie-0013.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">荡妇</a><a href="./movie-0021.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">非洲历险记</a><a href="./movie-0022.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">团战之夜</a><a href="./movie-0030.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">第七天堂</a><a href="./movie-0043.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">海绵宝宝国语</a><a href="./movie-0056.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">钻石王牌第二季</a>
+          </div>
+          <a href="./category-romance-drama.html" class="inline-flex items-center text-mountain-600 hover:text-mountain-700 font-semibold">进入分类 →</a>
+        </article>
+        <article class="category-panel rounded-2xl p-6">
+          <a href="./category-action-adventure.html" class="block">
+            <span class="section-kicker mb-4">动作冒险</span>
+            <h2 class="text-2xl font-bold text-ink-900 mb-3">动作冒险免费在线观看</h2>
+            <p class="text-mist-600 leading-relaxed mb-5">面向动作、冒险、战争与热血题材爱好者的片库入口。</p>
+          </a>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-2 mb-5">
+            <a href="./movie-0031.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">南太平洋之恋</a><a href="./movie-0037.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">2023中秋奇妙游</a><a href="./movie-0044.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">花甲少年趣旅行</a><a href="./movie-0050.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">极限长征</a><a href="./movie-0064.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">监狱纵火犯</a><a href="./movie-0065.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">夏日小镇</a>
+          </div>
+          <a href="./category-action-adventure.html" class="inline-flex items-center text-mountain-600 hover:text-mountain-700 font-semibold">进入分类 →</a>
+        </article>
+        <article class="category-panel rounded-2xl p-6">
+          <a href="./category-fantasy-sci-fi.html" class="block">
+            <span class="section-kicker mb-4">奇幻科幻</span>
+            <h2 class="text-2xl font-bold text-ink-900 mb-3">奇幻科幻免费在线观看</h2>
+            <p class="text-mist-600 leading-relaxed mb-5">包含奇幻设定、科幻世界、超自然叙事与想象力作品。</p>
+          </a>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-2 mb-5">
+            <a href="./movie-0007.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">虎将征西</a><a href="./movie-0010.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">一次别离</a><a href="./movie-0019.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">马后炮</a><a href="./movie-0028.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">风流皇后</a><a href="./movie-0048.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">瘦子</a><a href="./movie-0077.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">失婚记</a>
+          </div>
+          <a href="./category-fantasy-sci-fi.html" class="inline-flex items-center text-mountain-600 hover:text-mountain-700 font-semibold">进入分类 →</a>
+        </article>
+        <article class="category-panel rounded-2xl p-6">
+          <a href="./category-comedy-family.html" class="block">
+            <span class="section-kicker mb-4">喜剧家庭</span>
+            <h2 class="text-2xl font-bold text-ink-900 mb-3">喜剧家庭免费在线观看</h2>
+            <p class="text-mist-600 leading-relaxed mb-5">汇集轻松喜剧、家庭陪伴、治愈向与适合放松观看的内容。</p>
+          </a>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-2 mb-5">
+            <a href="./movie-0006.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">超级明星金·卡戴珊</a><a href="./movie-0015.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">小龙虾游山庄</a><a href="./movie-0026.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">孝女巧遇亲生父</a><a href="./movie-0029.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">血锁情义心</a><a href="./movie-0041.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">忘情巴黎</a><a href="./movie-0068.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">玉笑珠香</a>
+          </div>
+          <a href="./category-comedy-family.html" class="inline-flex items-center text-mountain-600 hover:text-mountain-700 font-semibold">进入分类 →</a>
+        </article>
+        <article class="category-panel rounded-2xl p-6">
+          <a href="./category-history-biography.html" class="block">
+            <span class="section-kicker mb-4">历史传记</span>
+            <h2 class="text-2xl font-bold text-ink-900 mb-3">历史传记免费在线观看</h2>
+            <p class="text-mist-600 leading-relaxed mb-5">以历史、人物、时代变迁和真实感叙事为重点的分类。</p>
+          </a>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-2 mb-5">
+            <a href="./movie-0008.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">幽情密使</a><a href="./movie-0020.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">拉塞尔·皮特斯:臭名远扬</a><a href="./movie-0027.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">男欢女爱</a><a href="./movie-0038.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">风尘女</a><a href="./movie-0047.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">越洋救援</a><a href="./movie-0069.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">天国之恋火</a>
+          </div>
+          <a href="./category-history-biography.html" class="inline-flex items-center text-mountain-600 hover:text-mountain-700 font-semibold">进入分类 →</a>
+        </article>
+        <article class="category-panel rounded-2xl p-6">
+          <a href="./category-animation-kids.html" class="block">
+            <span class="section-kicker mb-4">动漫少儿</span>
+            <h2 class="text-2xl font-bold text-ink-900 mb-3">动漫少儿免费在线观看</h2>
+            <p class="text-mist-600 leading-relaxed mb-5">覆盖动画、校园、成长、少儿与轻幻想内容。</p>
+          </a>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-2 mb-5">
+            <a href="./movie-0002.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">珍爱泉源</a><a href="./movie-0004.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">爱爱塞上路</a><a href="./movie-0024.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">奔腾岁月2019</a><a href="./movie-0025.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">李碧华鬼魅系列:奇幻夜</a><a href="./movie-0039.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">美国夫人</a><a href="./movie-0051.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">后背2022</a>
+          </div>
+          <a href="./category-animation-kids.html" class="inline-flex items-center text-mountain-600 hover:text-mountain-700 font-semibold">进入分类 →</a>
+        </article>
+        <article class="category-panel rounded-2xl p-6">
+          <a href="./category-world-picks.html" class="block">
+            <span class="section-kicker mb-4">海外精选</span>
+            <h2 class="text-2xl font-bold text-ink-900 mb-3">海外精选免费在线观看</h2>
+            <p class="text-mist-600 leading-relaxed mb-5">整理来自不同地区的海外佳作，题材多元，风格鲜明。</p>
+          </a>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-2 mb-5">
+            <a href="./movie-0001.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">指环王3:王者无敌国语</a><a href="./movie-0003.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">瞠目结舌</a><a href="./movie-0005.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">关东大先生</a><a href="./movie-0011.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">菲律宾浴血战</a><a href="./movie-0018.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">修女有枪</a><a href="./movie-0032.html" class="text-sm text-mist-600 hover:text-mountain-600 line-clamp-1">衣橱国语</a>
+          </div>
+          <a href="./category-world-picks.html" class="inline-flex items-center text-mountain-600 hover:text-mountain-700 font-semibold">进入分类 →</a>
+        </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-ink-900 text-mist-300 mt-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-8">
+        <div>
+          <div class="flex items-center space-x-3 mb-4">
+            <span class="w-10 h-10 bg-gradient-to-br from-mountain-500 to-mountain-700 rounded-lg flex items-center justify-center logo-mark">剧</span>
+            <span class="text-xl font-bold text-white">国产好剧</span>
+          </div>
+          <p class="text-sm leading-relaxed mb-4">国产电视剧视频免费在线播放，高清全集内容快速浏览，热播榜与分类片库多入口直达。</p>
+        </div>
+        <div>
+          <h2 class="text-white font-semibold mb-4">影片分类</h2>
+          <ul class="space-y-2 text-sm">
+              <li><a href="./category-hot-drama.html" class="hover:text-mountain-400 transition-colors">热播好剧</a></li>
+              <li><a href="./category-hd-movie.html" class="hover:text-mountain-400 transition-colors">高清电影</a></li>
+              <li><a href="./category-mystery-thriller.html" class="hover:text-mountain-400 transition-colors">悬疑惊悚</a></li>
+              <li><a href="./category-romance-drama.html" class="hover:text-mountain-400 transition-colors">爱情剧情</a></li>
+              <li><a href="./category-action-adventure.html" class="hover:text-mountain-400 transition-colors">动作冒险</a></li>
+              <li><a href="./category-fantasy-sci-fi.html" class="hover:text-mountain-400 transition-colors">奇幻科幻</a></li>
+              <li><a href="./category-comedy-family.html" class="hover:text-mountain-400 transition-colors">喜剧家庭</a></li>
+              <li><a href="./category-history-biography.html" class="hover:text-mountain-400 transition-colors">历史传记</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-white font-semibold mb-4">快速入口</h2>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./index.html" class="hover:text-mountain-400 transition-colors">首页推荐</a></li>
+            <li><a href="./categories.html" class="hover:text-mountain-400 transition-colors">分类片库</a></li>
+            <li><a href="./ranking.html" class="hover:text-mountain-400 transition-colors">热播榜单</a></li>
+            <li><a href="./search.html" class="hover:text-mountain-400 transition-colors">影片搜索</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-ink-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-mist-400">
+        <p>© 国产好剧 · 国产电视剧视频免费在线观看</p>
+        <div class="flex items-center space-x-4 mt-4 md:mt-0">
+          <a href="./categories.html" class="hover:text-mountain-400 transition-colors">分类</a>
+          <span>·</span>
+          <a href="./ranking.html" class="hover:text-mountain-400 transition-colors">榜单</a>
+          <span>·</span>
+          <a href="./search.html" class="hover:text-mountain-400 transition-colors">搜索</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="./app.js"></script>
+
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
